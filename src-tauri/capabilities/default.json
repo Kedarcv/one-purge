@@ -1,0 +1,30 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "enables the default permissions",
+  "windows": [
+    "main",
+    "buddy"
+  ],
+  "permissions": [
+    "core:default",
+    "shell:allow-open",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "core:window:allow-inner-position",
+    "core:window:allow-outer-position",
+    "core:webview:allow-webview-position",
+    "core:webview:allow-set-webview-position",
+    {
+      "identifier": "shell:allow-execute",
+      "allow": [
+        {
+          "name": "binaries/onepurge-voice",
+          "sidecar": true,
+          "args": true
+        }
+      ]
+    }
+  ]
+}
